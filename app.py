@@ -147,7 +147,7 @@ font-size:17px;
 color:#BDBDBD;
 ">
 
-Paste an email below or upload a <b>.txt</b> file to begin analysis.
+Paste an email below and click **Analyze Email** to detect whether it is phishing or legitimate.
 
 </p>
 
@@ -240,7 +240,7 @@ def predict_email(email):
 if predict_button:
 
     if email_text.strip() == "":
-        st.warning("⚠️ Please enter an email or upload a text file.")
+        st.warning("⚠️ Please enter an email.")
 
     else:
 
