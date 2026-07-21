@@ -1,4 +1,15 @@
-# 🛡️ AI-Driven Phishing Email Detection Using NLP
+# 🛡️ AI-Driven Phishing Email Detection Using NLP and Machine Learning
+<p align="center">
+
+<a href="https://ai-driven-phishing-email-detection-khqkaep8lwtbr88hhhxvmd.streamlit.app">
+  <img src="https://img.shields.io/badge/🚀%20Live%20Demo-Try%20Now-success?style=for-the-badge" alt="Live Demo">
+</a>
+
+<a href="https://github.com/ashutoshsharma-08/AI-Driven-Phishing-Email-Detection">
+  <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository">
+</a>
+
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.10+-blue.svg">
