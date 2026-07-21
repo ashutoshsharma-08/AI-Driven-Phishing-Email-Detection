@@ -172,3 +172,54 @@ GitHub: https://github.com/ashutoshsharma-08
 ## ⭐ Support
 
 If you found this project useful, consider giving this repository a ⭐ on GitHub.
+
+---
+
+# 📸 Application Screenshots
+
+## 🏠 Home Page
+
+The home page provides a clean and interactive interface where users can enter the email content for phishing analysis.
+
+<p align="center">
+  <img src="screenshots/home.png" alt="Home Page" width="900">
+</p>
+
+---
+
+## 📧 Email Prediction
+
+After clicking **Analyze Email**, the machine learning model predicts whether the email is **Phishing** or **Legitimate** along with the confidence score.
+
+<p align="center">
+  <img src="screenshots/prediction.png" alt="Prediction" width="900">
+</p>
+
+---
+
+## ⚠️ Risk Analysis
+
+The application displays the risk level based on the prediction confidence, helping users understand how dangerous the email may be.
+
+<p align="center">
+  <img src="screenshots/risk.png" alt="Risk Analysis" width="900">
+</p>
+
+---
+
+## 📊 Email Statistics
+
+The application also provides useful statistics such as:
+
+- Total Characters
+- Total Words
+- Number of URLs
+- Email Addresses
+- Suspicious Keywords
+- Prediction Confidence
+
+<p align="center">
+  <img src="screenshots/statistics.png" alt="Email Statistics" width="900">
+</p>
+
+---
